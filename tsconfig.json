@@ -23,7 +23,8 @@
     "**/*.tsx",
     "**/*.mts",
     ".next/types/**/*.ts",
-    ".next/dev/types/**/*.ts"
+    ".next/dev/types/**/*.ts",
+    ".intlayer/**/*.ts" // Include the auto-generated types
   ],
   "exclude": ["node_modules"]
 }
