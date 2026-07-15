@@ -1,6 +1,6 @@
 "use client"
 
-import { checkIsExternalLink } from "@/shared/lib/link"
+import { checkIsExternalLink } from "@/shared/lib/check-is-external-link"
 import { getLocalizedUrl } from "intlayer"
 import { useLocale } from "next-intlayer"
 import NextLink, { type LinkProps as NextLinkProps } from "next/link"
